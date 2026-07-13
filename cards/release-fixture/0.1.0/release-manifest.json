@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "slug": "release-fixture",
+  "version": "0.1.0",
+  "tag": "release-fixture-v0.1.0",
+  "artifacts": [
+    {
+      "path": "release-fixture.json",
+      "sha256": "992c210a10369ebfca521cfe2dfaa600f3765b09df532ab101aa128035f67ed4",
+      "bytes": 1523
+    }
+  ]
+}

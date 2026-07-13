@@ -1,0 +1,48 @@
+{
+  "name": "SillyTavernWork Release Fixture",
+  "description": "A deterministic, media-free fixture for validating the public release boundary.",
+  "first_mes": "This card is a deterministic SillyTavernWork release fixture. It contains no user data, external media, or model-generated response.",
+  "creatorcomment": "",
+  "data": {
+    "name": "SillyTavernWork Release Fixture",
+    "description": "A deterministic, media-free fixture for validating the public release boundary.",
+    "first_mes": "This card is a deterministic SillyTavernWork release fixture. It contains no user data, external media, or model-generated response.",
+    "creator_notes": "",
+    "creator": "ReedSein",
+    "character_version": "0.1.0",
+    "alternate_greetings": [],
+    "extensions": {
+      "world": "SillyTavernWork Release Fixture",
+      "regex_scripts": [],
+      "tavern_helper": {},
+      "talkativeness": "0.5",
+      "fav": false,
+      "depth_prompt": {
+        "prompt": "",
+        "depth": 4,
+        "role": "system"
+      }
+    },
+    "character_book": {
+      "name": "SillyTavernWork Release Fixture",
+      "entries": []
+    },
+    "personality": "",
+    "scenario": "",
+    "mes_example": "",
+    "system_prompts": "",
+    "post_history_instructions": "",
+    "tags": [],
+    "group_only_greetings": []
+  },
+  "personality": "",
+  "scenario": "",
+  "mes_example": "",
+  "avatar": "none",
+  "talkativeness": "0.5",
+  "fav": false,
+  "tags": [],
+  "spec": "chara_card_v3",
+  "spec_version": "3.0",
+  "create_date": ""
+}
